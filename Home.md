@@ -3,7 +3,7 @@
 
 # TODO (ADD/REMOVE topics as required. Write your names on whichever module you are starting to document.)
 
-- [ ] Odroid Setup Instructions (In progress - Rohan)
+- [ ] Odroid Setup Instructions (In progress - Rohan) (Adding to Sai's doc on drive)
 - [ ] MATLAB code structure description/flow diagram explanation ()
 - [ ] Odroid code structure description/flow diagram explanation ()
 - [ ] Drone startup instructions ()
@@ -13,3 +13,4 @@
 - [ ] Drone build guide (In progress - Madeline, Qingwen)
 - [ ] 3D modeling/printing instructions (Not yet started - Qingwen)
 - [ ] Preflight checks and FLying safety tips (Not yet started - Ian)
+- [ ] Snapdragon documentation ()
