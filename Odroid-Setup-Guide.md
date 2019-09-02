@@ -48,7 +48,62 @@ rosdep update
 echo "source /opt/ros/kinetic/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
+
+## [Mavros](https://dev.px4.io/v1.9.0/en/ros/mavros_installation.html)
+
+```
+sudo apt-get install ros-kinetic-mavros ros-kinetic-mavros-extras
 ```
 ```
+wget https://raw.githubusercontent.com/mavlink/mavros/master/mavros/scripts/install_geographiclib_datasets.sh
+./install_geographiclib_datasets.sh
+```
+
+## Setting up ROS workspace and installing Terpcopter software
+
+- In a terminal on Odroid, type the following commands to initialize workspace.
+```
+mkdir -p ~/catkin_ws/src
+cd ~/catkin_ws
+catkin_make
+```
+```
+source devel/setup.bash
+```
+- Download Terpcopter software (in home directory)
+```
+cd ~
+git clone https://github.com/UMD-AMAV/Terpcopter3.0.git
+```
+- Copy the "Odroid" folder from the home directory to the workspace "src" folder
+```
+cp -r ~/Terpcopter3.0/Odroid/* ~/catkin_ws/src
+```
+- Build the packages
+```
+cd ~/catkin_ws
+catkin_make
+```
+
+## Installing Realsense software
+
+### Realsense SDK
+- Open a terminal window in Odroid and execute the following commands in order.
+```
+cd ~
+git clone https://github.com/IntelRealSense/librealsense.git
+sudo apt-get install git libssl-dev libusb-1.0-0-dev pkg-config libgtk-3-dev
+sudo apt-get install libglfw3-dev
+cd librealsense
+./scripts/setup_udev_rules.sh
+./scripts/patch-realsense-ubuntu-odroid-xu4-4.14.sh
+mkdir build
+cd build
+cmake ../ -DBUILD_EXAMPLES=true -DBUILD_GRAPHICAL_EXAMPLES=false
+sudo make uninstall && make clean && make && sudo make install
+```
+### 
+
+
 
 
