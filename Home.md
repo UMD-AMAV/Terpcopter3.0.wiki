@@ -3,7 +3,7 @@
 
 # TODO (ADD/REMOVE topics as required. Write your names on whichever module you are starting to document.)
 
-- [ ] Odroid Setup Instructions (In progress - Rohan) (Adding to Sai's doc on drive)
+- [ ] Odroid Setup Instructions (Testing required - Rohan) (Adding to Sai's doc on drive)
 - [ ] MATLAB code structure description/flow diagram explanation ()
 - [ ] Odroid code structure description/flow diagram explanation ()
 - [ ] Drone startup instructions ()
