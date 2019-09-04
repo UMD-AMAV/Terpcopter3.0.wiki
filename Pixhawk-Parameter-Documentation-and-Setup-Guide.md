@@ -5,4 +5,7 @@ This guide will walk users through the steps of setting up the Pixhawk Mini flig
 Within the provided link are a set of instructions for Windows, Mac OS X, and Ubuntu Linux.
 2. Once QGroundControl is downloaded, we are able to open it and proceed to the Pixhawk Setup.
 ## Using QGroundControl to connect to Pixhawk Mini
+1. **What is the Pixhawk Mini?** Pixhawk Mini is an autpilot flight controller that we use to fly the quadcopter. Within the Pixhawk Mini's microSD, we install the "PX4 flight stack". Note: This installation is done using QGroundControl. 
 ### First Time Setup of the Pixhawk Mini
+
+### Connection Methods for the Pixhawk to QGroundControl
