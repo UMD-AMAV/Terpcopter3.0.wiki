@@ -9,3 +9,20 @@ Within the provided link are a set of instructions for Windows, Mac OS X, and Ub
 ### First Time Setup of the Pixhawk Mini
 
 ### Connection Methods for the Pixhawk to QGroundControl
+
+# Documented Parameters Changed
+## Parameters that Fixed Pre-Flight Error
+
+## Parameters Necessary for use of Visual Inertial Odometry (VIO)
+| Parameter Name | Default Value | Changed Value | Description|
+| --- | --- | --- | --- |
+| `EKF2_AID_MASK` | 0 | *23* |
+##  Parameters 
+| Parameter Name | Default Value | Changed Value | Description|
+| --- | --- | --- | --- |
+| `EKF2_RNG_AID` | disabled | *Range aid enabled* | |
+| `EKF2_RNG_A_HMAX` | 5 | *10* |
+| `EKF2_RNG_A_VMAX` | 1 | *0.1* |
+
+
+
