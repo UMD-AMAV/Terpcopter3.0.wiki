@@ -40,6 +40,17 @@ sudo apt-get update
 ```
 sudo apt-get install ros-kinetic-desktop-full
 ```
+
+If you get:
+```
+E: Could not get lock /var/lib/dpkg/lock – open (11: Resource temporarily unavailable)
+E: Unable to lock the administration directory (/var/lib/dpkg/), is another process using it
+```
+Then fix is to use:
+```
+sudo killall apt apt-get
+```
+
 ```
 sudo rosdep init
 rosdep update
