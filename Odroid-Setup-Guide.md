@@ -27,7 +27,7 @@ ssh odroid@<odroid's IP>
 ## [ROS (Kinetic)](http://wiki.ros.org/kinetic/Installation/Ubuntu)
 
 The installation steps in the link above work properly. They are repeated again here.
-- Once you have access to the odroid (via SSH or directly using a monitor), type in the following commands in order
+1. Once you have access to the odroid (via SSH or directly using a monitor), type in the following commands in order
 ```
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
 ```
@@ -37,20 +37,19 @@ sudo apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key C1CF6E31
 ```
 sudo apt-get update
 ```
+2. Install ROS Kinetic
 ```
 sudo apt-get install ros-kinetic-desktop-full
 ```
 
-**NOTE If you get:**
-```
-E: Could not get lock /var/lib/dpkg/lock – open (11: Resource temporarily unavailable)
-E: Unable to lock the administration directory (/var/lib/dpkg/), is another process using it
-```
+Note: If you get
+**E: Could not get lock /var/lib/dpkg/lock – open (11: Resource temporarily unavailable)**
+**E: Unable to lock the administration directory (/var/lib/dpkg/), is another process using it.**
 Then fix is to use:
-```
-sudo killall apt apt-get
-```
-Redo 
+**sudo killall apt apt-get**
+Now retry step 2
+
+3. Update ROS dependencies 
 ```
 sudo rosdep init
 rosdep update
@@ -67,7 +66,10 @@ sudo apt-get install ros-kinetic-mavros ros-kinetic-mavros-extras
 ```
 ```
 wget https://raw.githubusercontent.com/mavlink/mavros/master/mavros/scripts/install_geographiclib_datasets.sh
-./install_geographiclib_datasets.sh
+
+chmod +x install_geographiclib_datasets.sh
+
+sudo ./install_geographiclib_datasets.sh
 ```
 
 ## Setting up ROS workspace and installing Terpcopter software
